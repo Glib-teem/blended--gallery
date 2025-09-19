@@ -1,0 +1,36 @@
+.galleryWrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.loadMoreWrapper {
+  margin: 24px 0;
+}
+
+.loadMoreBtn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 12px 28px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.25s ease, transform 0.15s ease;
+}
+
+.loadMoreBtn:hover:not(:disabled) {
+  background-color: #0056b3;
+  transform: translateY(-2px);
+}
+
+.loadMoreBtn:active:not(:disabled) {
+  background-color: #004080;
+  transform: translateY(0);
+}
+
+.loadMoreBtn:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
